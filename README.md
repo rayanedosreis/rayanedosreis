@@ -38,7 +38,7 @@ Sou estudante de Engenharia de Software e Farmácia, e estou construindo minha t
 |---|---|
 | 🏥 **[Gonik Health](https://github.com/rayanedosreis/Gonik-Health)** | Sistema web para gerenciamento de atendimentos |
 | 📚 **[Indexa — Acervo](https://github.com/rayanedosreis/Indexa---Acervo)** | Sistema de biblioteca com orientação a objetos |
-| 🌱 **[Educar é Vida](https://github.com/rayanedosreis/educar-e-vida)** | Projeto extensionista de educação |
+| 🌱 **[Educar é Vida](https://github.com/rayanedosreis/Projeto-educar-e-vida)** | Projeto extensionista de educação |
 
 ---
 
